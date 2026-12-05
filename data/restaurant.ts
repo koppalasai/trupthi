@@ -8,7 +8,7 @@ export const restaurantData: RestaurantInfo = {
   teluguTagline: "ప్రకృతి నుంచి... పళ్లెం వరకు",
   teluguSubtitle: "గోవు ఆధారిత ప్రకృతి ఉత్పత్తులు మరియు ఆహారం",
   badge: "100% Pure Telugu Vegetarian",
-  phonePlaceholder: "+91 94900 62627",
+  phonePlaceholder: "+91 91820 56504",
   landmark: "Beside HP Petrol Bunk (Dr. Raju Agencies), Near GITAM University Road",
   addressPlaceholder: "Beside HP Petrol Bunk (Dr. Raju Agencies), NH-16, Vivekananda Nagar, Yendada, Visakhapatnam, Andhra Pradesh 530045",
   city: "Visakhapatnam, Andhra Pradesh",

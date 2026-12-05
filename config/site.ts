@@ -11,9 +11,9 @@ export const siteConfig = {
   ogImage: "https://res.cloudinary.com/djaaoxrv9/image/upload/v1789108766/hero-bhojanam_rzk7lq.jpg",
   logo: "https://res.cloudinary.com/djaaoxrv9/image/upload/v1789108749/trupthi-logo-transparent_po0w30.png",
   contact: {
-    phone: "+91 94900 62627",
-    rawPhone: "+919490062627",
-    whatsappPhone: "919490062627",
+    phone: "+91 91820 56504",
+    rawPhone: "+919182056504",
+    whatsappPhone: "919182056504",
     address: "Beside HP Petrol Bunk (Dr. Raju Agencies), NH-16, Vivekananda Nagar, Yendada, Visakhapatnam, Andhra Pradesh - 530045",
     landmark: "Beside HP Petrol Bunk (Dr. Raju Agencies)",
     city: "Visakhapatnam",

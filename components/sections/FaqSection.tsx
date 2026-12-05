@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { ChevronDown, HelpCircle, Sparkles } from "lucide-react";
+import { siteConfig } from "@/config/site";
 
 interface FaqItem {
   question: string;
@@ -178,7 +179,7 @@ export default function FaqSection() {
             </p>
           </div>
           <a
-            href="tel:+919490062627"
+            href={`tel:${siteConfig.contact.rawPhone}`}
             className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#246B32] hover:bg-[#1B5226] text-white text-xs font-bold tracking-wide transition-all shadow-md hover:shadow-lg whitespace-nowrap"
           >
             Call Guest Desk
